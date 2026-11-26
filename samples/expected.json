@@ -1,0 +1,196 @@
+[
+  {
+    "file": "invoice_001.pdf",
+    "invoice_id": "INV-1001",
+    "invoice_date": "2026-11-05",
+    "due_date": "2026-11-20",
+    "supplier_name": "Northfield Office Supplies (sample)",
+    "customer_name": "Bluebird Trading Co (sample)",
+    "currency": "USD",
+    "line_items": [
+      {
+        "description": "A4 paper, box of 5 reams",
+        "quantity": 10,
+        "unit_price": 25.0,
+        "amount": 250.0
+      },
+      {
+        "description": "Office chair, mesh back",
+        "quantity": 4,
+        "unit_price": 200.0,
+        "amount": 800.0
+      },
+      {
+        "description": "Desk lamp, LED",
+        "quantity": 12,
+        "unit_price": 25.0,
+        "amount": 300.0
+      }
+    ],
+    "line_items_sum": 1350.0,
+    "printed_subtotal": 1350.0,
+    "tax": 216.0,
+    "total": 1566.0,
+    "expected_check": "MATCH"
+  },
+  {
+    "file": "invoice_002.pdf",
+    "invoice_id": "HCR-2291",
+    "invoice_date": "2026-11-12",
+    "due_date": "2026-12-12",
+    "supplier_name": "Harbor Coffee Roasters (sample)",
+    "customer_name": "Corner Cafe (sample)",
+    "currency": "USD",
+    "line_items": [
+      {
+        "description": "Espresso blend, 1 kg bag",
+        "quantity": 20,
+        "unit_price": 18.5,
+        "amount": 370.0
+      },
+      {
+        "description": "Decaf blend, 1 kg bag",
+        "quantity": 5,
+        "unit_price": 19.75,
+        "amount": 98.75
+      },
+      {
+        "description": "Paper filters, pack of 100",
+        "quantity": 8,
+        "unit_price": 4.25,
+        "amount": 34.0
+      },
+      {
+        "description": "Takeaway cups 12 oz, case of 500",
+        "quantity": 2,
+        "unit_price": 46.0,
+        "amount": 92.0
+      },
+      {
+        "description": "Vanilla syrup, 750 ml",
+        "quantity": 6,
+        "unit_price": 7.9,
+        "amount": 47.4
+      }
+    ],
+    "line_items_sum": 642.15,
+    "printed_subtotal": 642.15,
+    "tax": 0.0,
+    "total": 642.15,
+    "expected_check": "MATCH"
+  },
+  {
+    "file": "invoice_003.pdf",
+    "invoice_id": "IPH/26/0457",
+    "invoice_date": "2026-11-18",
+    "due_date": "2026-12-18",
+    "supplier_name": "Indus Print House (sample)",
+    "customer_name": "Sample Events Pvt Ltd",
+    "currency": "PKR",
+    "line_items": [
+      {
+        "description": "Business cards, 1000 pcs",
+        "quantity": 3,
+        "unit_price": 4500.0,
+        "amount": 13500.0
+      },
+      {
+        "description": "Roll-up banner 3x6 ft",
+        "quantity": 2,
+        "unit_price": 12500.0,
+        "amount": 25000.0
+      },
+      {
+        "description": "A5 flyers, full colour, 5000 pcs",
+        "quantity": 1,
+        "unit_price": 38000.0,
+        "amount": 38000.0
+      }
+    ],
+    "line_items_sum": 76500.0,
+    "printed_subtotal": 76500.0,
+    "tax": 12240.0,
+    "total": 88740.0,
+    "expected_check": "MATCH"
+  },
+  {
+    "file": "invoice_005.pdf",
+    "invoice_id": "INV-1017",
+    "invoice_date": "2026-11-22",
+    "due_date": "2026-12-22",
+    "supplier_name": "Northfield Office Supplies (sample)",
+    "customer_name": "Bluebird Trading Co (sample)",
+    "currency": "USD",
+    "line_items": [
+      {
+        "description": "Laser toner cartridge, black",
+        "quantity": 3,
+        "unit_price": 62.0,
+        "amount": 186.0
+      },
+      {
+        "description": "A4 paper, box of 5 reams",
+        "quantity": 6,
+        "unit_price": 25.0,
+        "amount": 150.0
+      },
+      {
+        "description": "Stapler, heavy duty",
+        "quantity": 2,
+        "unit_price": 18.5,
+        "amount": 37.0
+      },
+      {
+        "description": "Document folders, pack of 50",
+        "quantity": 4,
+        "unit_price": 12.25,
+        "amount": 49.0
+      }
+    ],
+    "line_items_sum": 422.0,
+    "printed_subtotal": 422.0,
+    "tax": 67.52,
+    "total": 489.52,
+    "expected_check": "MATCH"
+  },
+  {
+    "file": "invoice_004_wrong_subtotal.pdf",
+    "invoice_id": "GH-88012",
+    "invoice_date": "2026-11-20",
+    "due_date": "2026-11-25",
+    "supplier_name": "Greenfield Hardware (sample)",
+    "customer_name": "Maple Renovations (sample)",
+    "currency": "USD",
+    "line_items": [
+      {
+        "description": "Cordless drill 18V",
+        "quantity": 2,
+        "unit_price": 129.0,
+        "amount": 258.0
+      },
+      {
+        "description": "Wood screws, box of 200",
+        "quantity": 15,
+        "unit_price": 6.4,
+        "amount": 96.0
+      },
+      {
+        "description": "Interior paint, white, 5 L",
+        "quantity": 6,
+        "unit_price": 32.5,
+        "amount": 195.0
+      },
+      {
+        "description": "Paint brush set, 5 pcs",
+        "quantity": 4,
+        "unit_price": 11.25,
+        "amount": 45.0
+      }
+    ],
+    "line_items_sum": 594.0,
+    "printed_subtotal": 634.0,
+    "tax": 63.4,
+    "total": 697.4,
+    "expected_check": "MISMATCH"
+  }
+]

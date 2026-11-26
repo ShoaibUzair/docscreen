@@ -1,0 +1,26 @@
+# --- Never commit these -------------------------------------------------
+# Your own settings (project ID, processor ID, bucket name).
+.env
+.env.*
+!.env.example
+
+# Google credential files. This project does not need any (it uses
+# `gcloud auth application-default login`), but block them in case one
+# is ever downloaded into this folder.
+*credentials*.json
+*service-account*.json
+*service_account*.json
+*-key.json
+*.pem
+*.p12
+*.key
+.streamlit/secrets.toml
+
+# --- Local clutter ------------------------------------------------------
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+output/
+Claude outputs/
+.vscode/

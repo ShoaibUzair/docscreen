@@ -1,0 +1,7 @@
+google-cloud-documentai
+google-cloud-storage
+google-cloud-bigquery
+streamlit
+pandas
+pytest
+reportlab
